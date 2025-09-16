@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divya Sri - Data Analyst Portfolio</title>
+  <style>
+    /* General Styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(52, 152, 219, 0.85)),
+              url("background image.jpg") no-repeat center center/cover;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #2c3e50, #3498db);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #fff;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #3498db;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #2c3e50;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid #3498db;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .skills, .projects, .contact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    h1, h2, h3 {
+        color: #fff;  /* white */
+      }
+      p {
+        color: #f1f1f1; /* light gray so it's softer than pure white */
+      }
+
+
+    .card {
+      background: white;
+      color:purple;
+      font-size: larger;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    h3{
+        color:black;  /* white */
+      }
+    .card p {
+        color:purple; /* light gray so it's softer than pure white */
+      }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #3498db;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 1rem;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #2c3e50;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #2c3e50;
+      color: white;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Divya Sri</h1>
+    <p>Data Analyst | Python | SQL | Power BI | Excel</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am a passionate <b>Data Analyst</b> skilled in Python, SQL, Power BI, and Excel. 
+    I love transforming raw data into meaningful insights and building dashboards 
+    that help businesses make data-driven decisions.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">Python</div>
+      <div class="card">SQL</div>
+      <div class="card">Power BI</div>
+      <div class="card">Excel</div>
+      <div class="card">Data Visualization</div>
+      <div class="card">Machine Learning Basics</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Cake Bakery Management System</h3>
+            <p>Django-based system with order management, stock tracking, and customer dashboard.</p>
+          </div>
+      <div class="card">
+        <h3>Blinkit Data Analysis Dashboard</h3>
+        <p>Created an interactive Power BI dashboard to analyze sales, profit, and customer insights.</p>
+      </div>
+      <div class="card">
+        <h3>Zomato Data Analysis</h3><br>
+        <p>Developed with Python Flask & SQL queries to extract valuable insights from customer order data.</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <a href="Divya_Data_Analyst.pdf" class="btn" download>📄 Download My Resume</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+    
+        <div class="card">
+          📧 Email: 
+          <a href="mailto:divyasriprakash123@email.com">
+            divyasriprakash123@email.com
+          </a>
+        </div>
+    
+        <div class="card">
+          🔗 LinkedIn: 
+          <a href="https://www.linkedin.com/in/divya-srijj" target="_blank">
+            linkedin.com/in/divya-srijj
+          </a>
+        </div>
+    
+        <div class="card">
+          💻 GitHub: 
+          <a href="https://github.com/divyasrijp" target="_blank">
+            github.com/divyasrijp
+          </a>
+        </div>
+    
+      </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Divya Sri | Data Analyst Portfolio</p>
+  </footer>
+
+</body>
+</html>
